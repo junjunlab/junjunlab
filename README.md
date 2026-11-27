@@ -41,7 +41,7 @@ Gene expression is regulated from chromatin accessibility to RNA modifications a
 
 ## More packages
 
-**R:** [ORFfinderR](https://github.com/junjunlab/ORFfinderR) · [bulkPseudotime](https://github.com/junjunlab/bulkPseudotime) · [JunJunZai](https://github.com/junjunlab/JunJunZai) · [metaplot](https://github.com/junjunlab/metaplot) · [ggSCvis](https://github.com/junjunlab/ggSCvis) · [ggcirclize](https://github.com/junjunlab/ggcirclize) · [ggChIPvis](https://github.com/junjunlab/ggChIPvis) · [RiboProfiler](https://github.com/junjunlab/RiboProfiler) · [BioSeqUtils](https://github.com/junjunlab/BioSeqUtils) · [jjPlot](https://github.com/junjunlab/jjPlot) · [tackPlotR](https://github.com/junjunlab/tackPlotR)
+**R:** [ggutils](https://github.com/junjunlab/ggutils) . [ORFfinderR](https://github.com/junjunlab/ORFfinderR) · [bulkPseudotime](https://github.com/junjunlab/bulkPseudotime) · [JunJunZai](https://github.com/junjunlab/JunJunZai) · [metaplot](https://github.com/junjunlab/metaplot) · [ggSCvis](https://github.com/junjunlab/ggSCvis) · [ggcirclize](https://github.com/junjunlab/ggcirclize) · [ggChIPvis](https://github.com/junjunlab/ggChIPvis) · [RiboProfiler](https://github.com/junjunlab/RiboProfiler) · [BioSeqUtils](https://github.com/junjunlab/BioSeqUtils) · [jjPlot](https://github.com/junjunlab/jjPlot) · [tackPlotR](https://github.com/junjunlab/tackPlotR)
 
 **Python:** [trackPy](https://github.com/junjunlab/trackPy) · [GetTransTool](https://github.com/junjunlab/GetTransTool) · [GetGeneLength](https://github.com/junjunlab/GetGeneLength) · [GetTsite](https://github.com/junjunlab/GetTsite)
 
